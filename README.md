@@ -96,9 +96,7 @@ All routes are under `/api`. Everything except health, register and login needs 
 
 ## AI development experience
 
-<!-- Fill in only after doing each task. -->
 | # | Activity | How Code0 helped | What I verified myself | Outcome |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Traced the incident resolution workflow | Explained how the Resolve button connects the frontend, API, backend controller and database. | Checked the component files, API calls, status validation and MongoDB save operation. | Understood the complete incident resolution workflow. |
+| 2 | Reviewed backend security | Identified potential authorization issues and suggested improvements to incident access control. | Reviewed the incident controller and confirmed that role-based and team-based permissions are not implemented. | Identified an authorization gap and documented possible security improvements. |
